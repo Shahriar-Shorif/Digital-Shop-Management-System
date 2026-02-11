@@ -1,0 +1,7 @@
+__pycache__/
+build/
+dist/
+*.spec
+shop.db
+config.json
+backups/

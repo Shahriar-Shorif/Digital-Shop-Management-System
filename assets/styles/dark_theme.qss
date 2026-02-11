@@ -1,0 +1,105 @@
+/* =======================================================
+   আধুনিক ডার্ক POS থিম (Modern Dark POS Theme)
+   ======================================================= */
+
+/* --- মূল উইন্ডো এবং সাধারণ সেটিং --- */
+QMainWindow, QWidget {
+    background-color: #1e1e2d; /* খুব গাঢ় নীল-ধূসর ব্যাকগ্রাউন্ড */
+    color: #ffffff; /* সাদা টেক্সট */
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* --- ইনপুট ফিল্ড (বারকোড স্ক্যানার) --- */
+QLineEdit {
+    background-color: #2b2b40; /* ইনপুটের ব্যাকগ্রাউন্ড */
+    border: 2px solid #3a3a50;
+    border-radius: 8px; /* কোণাগুলো গোল করা */
+    padding: 15px;
+    font-size: 18px;
+    color: #00d084; /* টাইপ করার সময় সবুজ রঙ */
+}
+
+QLineEdit:focus {
+    border: 2px solid #00d084; /* ক্লিক করলে বর্ডার সবুজ হবে */
+}
+
+/* --- টেবিল ডিজাইন (কার্ট) --- */
+QTableWidget {
+    background-color: #2b2b40;
+    border: none;
+    gridline-color: #3a3a50; /* টেবিলের দাগের রঙ */
+    font-size: 15px;
+}
+
+QTableWidget::item {
+    padding: 10px;
+    border-bottom: 1px solid #3a3a50;
+}
+
+QTableWidget::item:selected {
+    background-color: #3a3a50; /* সিলেক্ট করলে যে রঙ হবে */
+}
+
+/* টেবিলের হেডার (শিরোনাম) */
+QHeaderView::section {
+    background-color: #1e1e2d;
+    color: #a0a0c0; /* হালকা ধূসর টেক্সট */
+    padding: 12px;
+    border: none;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+/* --- বাটন ডিজাইন --- */
+QPushButton {
+    background-color: #3a3a50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+QPushButton:hover {
+    background-color: #4a4a65; /* মাউস নিলে একটু উজ্জ্বল হবে */
+}
+
+QPushButton:pressed {
+    background-color: #2b2b40; /* ক্লিক করলে একটু দেবে যাবে */
+}
+
+/* --- বিশেষ বাটন (চেকআউট) --- */
+/* আমরা পাইথনে এই বাটনের একটি নাম দেব 'btnCheckout' */
+QPushButton#btnCheckout {
+    background-color: #00c853; /* উজ্জ্বল সবুজ রঙ */
+    color: white;
+    font-size: 22px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+QPushButton#btnCheckout:hover {
+    background-color: #00e676;
+}
+
+/* --- টোটাল এমাউন্ট লেবেল --- */
+/* আমরা পাইথনে এর নাম দেব 'lblTotal' */
+QLabel#lblTotal {
+    color: #00c853; /* সবুজ রঙ */
+    font-size: 36px;
+    font-weight: bold;
+    padding: 20px;
+    background-color: #2b2b40;
+    border-radius: 12px;
+    qproperty-alignment: AlignCenter; /* লেখা মাঝে থাকবে */
+}
+
+/* --- প্যানেল কন্টেইনার (ডান ও বাম পাশের বক্স) --- */
+QFrame#panelFrame {
+    background-color: #2b2b40; /* মূল ব্যাকগ্রাউন্ড থেকে একটু হালকা */
+    border-radius: 15px;
+    padding: 20px;
+}
